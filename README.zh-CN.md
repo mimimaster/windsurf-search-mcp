@@ -177,4 +177,4 @@ windsurf-search "tauri 窗口拖拽区域" --limit 5
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE License). See [LICENSE](./LICENSE).

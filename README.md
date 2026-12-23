@@ -124,4 +124,4 @@ RUN_LIVE_SEARCH=1 npm test      # also hit live API if key is configured
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE License). See [LICENSE](./LICENSE).
